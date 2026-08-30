@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Forge 09 tactical equipment catalog.">
+  <title>THE AMMUNATIONS | Tactical Supply</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Forge 09 home">
+      <span class="brand-mark">THE AMMUNATIONS</span>
+      <div class="hero-stamp"><span>EST. 2026</span></div>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#collection">Collection</a>
+      <a href="#specs">Field notes</a>
+      <a href="#about">Our standard</a>
+    </nav>
+    <button class="cart-trigger" id="cartTrigger" type="button" aria-label="Open cart">
+      <span>Cart</span><strong id="cartCount">0</strong>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Series 01 / Available now</p>
+        <h1 id="heroTitle">Built for<br><em>the decisive.</em></h1>
+        <p class="hero-description">A considered collection of field-ready platforms. No noise. No excess. Just equipment that earns its place.</p>
+        <a class="primary-button" href="#collection">Explore the collection <span>↘</span></a>
+      </div>
+      <div class="hero-visual">
+        
+        <img src="LOGO.png">
+        <div class="image-caption"><span>Featured platform</span></div>
+      </div>
+      <div class="hero-meta"><span>01 — 24</span><span>Precision / Utility / Control</span></div>
+    </section>
+
+    <section class="collection-section" id="collection" aria-labelledby="collectionTitle">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">The current issue</p>
+          <h2 id="collectionTitle">The collection<span>.</span></h2>
+        </div>
+        <p class="section-note">Twenty-four platforms. One standard.<br>Curated for the range and beyond.</p>
+      </div>
+      <div class="catalog-toolbar">
+        <nav class="category-nav" aria-label="Weapon categories">
+          <a class="active" href="#handguns">Handguns</a>
+          <a href="#smg">SMG</a>
+          <a href="#short-gun">Short Guns</a>
+          <a href="#rifles">Rifles</a>
+          <a href="#snipers">Snipers</a>
+          <a href="#machine-guns">Machine Guns</a>
+          <a href="#mele">Melee</a>
+        </nav>
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="productSearch" type="search" placeholder="Search the issue" aria-label="Search products">
+        </label>
+      </div>
+      <div class="category-sections" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No platforms match that search.</p>
+    </section>
+
+    <section class="manifesto" id="specs">
+      <div class="manifesto-index">F / 09<br><span>FIELD NOTES</span></div>
+      <div class="manifesto-copy"><p class="eyebrow">Our operating principle</p><h2>Quiet confidence<br>under pressure.</h2></div>
+      <div class="manifesto-detail"><p>Every platform is selected for balance, reliability, and the kind of control you notice only when everything else falls away.</p><a href="#about">Read our standard <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer id="about">
+    <div class="footer-brand">FORGE<span>/</span>09</div>
+    <div class="footer-details"><p>Responsible equipment for considered operators.</p><small>For demonstration purposes. Follow all local laws and safety requirements.</small></div>
+    <div class="footer-code">ISSUE 01<br>© 2024</div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">Your issue</p><h2>Cart <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="closeCart" type="button" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="cart-empty"><span>+</span><p>Your cart is ready<br>when you are.</p></div></div>
+    <div class="drawer-footer"><div class="total-row"><span>Estimated total</span><strong id="cartTotal">$0</strong></div><button class="checkout-button" id="checkoutButton" type="button">Proceed to checkout <span>↗</span></button><small>Secure checkout / ships discreetly</small></div>
+  </aside>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <div class="toast" id="toast" role="status">Added to your cart</div>
+  <script src="script.js"></script>
+</body>
+</html>
